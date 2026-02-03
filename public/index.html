@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customizable Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Authentication Section -->
+  <div id="auth-section" class="centered-card">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Dashboard Section -->
+  <div id="dashboard-section" style="display:none;">
+    <header>
+      <h2>My Dashboard</h2>
+      <div class="header-buttons">
+        <button onclick="addWidget('notes')">📝 Notes</button>
+        <button onclick="addWidget('tasks')">✅ Tasks</button>
+        <button onclick="addWidget('calendar')">📅 Calendar</button>
+        <button onclick="addWidget('weather')">☀️ Weather</button>
+        <button onclick="addWidget('news')">📰 News</button>
+        <button onclick="toggleTheme()">🌗 Theme</button>
+        <button onclick="saveDashboard()">💾 Save</button>
+        <button onclick="logout()">🚪 Logout</button>
+      </div>
+    </header>
+
+    <main id="widgets-container"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
